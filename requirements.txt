@@ -1,0 +1,9 @@
+fastapi>=0.115,<1
+uvicorn>=0.32,<1
+python-multipart>=0.0.18
+psycopg[binary]>=3.2,<4
+pgvector>=0.5,<1
+fastembed>=0.7,<1
+langgraph>=1.0,<2
+anthropic>=2,<3
+pypdf>=6,<8

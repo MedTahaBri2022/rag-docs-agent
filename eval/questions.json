@@ -1,0 +1,12 @@
+[
+  {"question": "Combien de jours de congé payé ai-je par an ?", "document": "conges.md"},
+  {"question": "Quel est le délai pour demander des vacances ?", "document": "conges.md"},
+  {"question": "Que deviennent mes congés non utilisés ?", "document": "conges.md"},
+  {"question": "Je suis malade, quel document dois-je envoyer ?", "document": "conges.md"},
+  {"question": "Combien de jours puis-je travailler depuis la maison ?", "document": "teletravail.md"},
+  {"question": "Quel jour faut-il venir au bureau ?", "document": "teletravail.md"},
+  {"question": "Qui paie la connexion internet à domicile ?", "document": "teletravail.md"},
+  {"question": "ما هو الحد الأقصى لوجبة الطعام؟", "document": "frais_ar.md"},
+  {"question": "متى يتم تعويض مصاريف التنقل؟", "document": "frais_ar.md"},
+  {"question": "Quel est le plafond pour un repas ?", "document": "frais_ar.md"}
+]
